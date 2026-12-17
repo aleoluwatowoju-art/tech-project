@@ -17,9 +17,9 @@ window.addEventListener("scroll", () => {
 menuIcon.addEventListener("click", () => {
     navMenu.classList.toggle("active")
     if (navMenu.classList.contains("active")) {
-        menuIcon.src = "../../assets/x-solid-full.svg"
+        menuIcon.src = "../project2/assets/x-solid-full.svg"
     } else {
-        menuIcon.src = "../../assets/bars-solid-full.svg"
+        menuIcon.src = "../project2/assets/bars-solid-full.svg"
     }
 })
 
